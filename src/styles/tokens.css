@@ -1,0 +1,48 @@
+:root {
+  /* Core palette */
+  --color-forest: #244A3A;
+  --color-forest-hover: #1C3A2D;
+  --color-sage: #8FAE9B;
+  --color-sage-soft: #E8EFEA;
+  --color-ivory: #F7F3E8;
+  --color-charcoal: #26312D;
+  --color-muted: #5A6661;
+  --color-white: #FFFFFF;
+  --color-border: #D8D2C2;
+  --color-surface-alt: #EFEAE0;
+
+  /* System state colors (used ONLY for real system states) */
+  --state-ok-text: #1B5E3A;
+  --state-ok-bg: #E7F4EC;
+  --state-ok-border: #9AC8AC;
+
+  --state-warn-text: #854D0E;
+  --state-warn-bg: #FEF5E4;
+  --state-warn-border: #E5C17B;
+
+  --state-fault-text: #991B1B;
+  --state-fault-bg: #FDECEC;
+  --state-fault-border: #E5A0A0;
+
+  --state-neutral-text: #26312D;
+  --state-neutral-bg: #EFEAE0;
+  --state-neutral-border: #CFC8B6;
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Spacing & sizing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --touch-min: 44px;
+  --sidebar-width: 240px;
+  --mobile-header-height: 56px;
+  --mobile-nav-height: 64px;
+}
