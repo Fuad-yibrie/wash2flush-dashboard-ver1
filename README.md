@@ -16,6 +16,8 @@ A local-Wi-Fi monitoring and operation dashboard for the **Wash2Flush** greywate
 - No router library (state-based navigation), no external fonts, no CDNs.
 
 ## Setup
+Repository: `https://github.com/Fuad-yibrie/wash2flush-dashboard-ver1.git` (`main`)
+
 1. Copy `.env.example` to `.env`:
    ```bash
    cp .env.example .env
