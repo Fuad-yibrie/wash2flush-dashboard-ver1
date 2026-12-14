@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "build:esp32": "vite build && node scripts/prepare-esp32-data.mjs",
     "preview": "vite preview",
     "mock-esp32": "node tools/mock-esp32/server.js"
   },
